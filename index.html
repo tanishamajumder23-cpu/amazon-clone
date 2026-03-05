@@ -1,9 +1,159 @@
 <!DOCTYPE html>
-<html>
+<!-- Tells browser this is a modern HTML5 document -->
+
+<html lang="en">
+<!-- Root element of the page. "en" helps accessibility + SEO -->
+
 <head>
-  <title>Amazon Clone</title>
+  <meta charset="UTF-8">
+  <!-- Allows all characters (important for symbols, emojis, etc.) -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CRITICAL: Makes layout responsive on laptops + phones -->
+
+  <title>LUXE — Youth Luxury Fashion</title>
+  <!-- Title shown in browser tab -->
+
+  <!-- PREMIUM GOOGLE FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Playfair = elegant headings
+       Inter = clean modern body text -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Connects your CSS file -->
 </head>
+
 <body>
-  <h1>Amazon Clone — Coming Soon 🚀</h1>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <header class="navbar">
+
+  <div class="logo">LUXE</div>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+
+</header>
+
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="hero">
+  <!-- This is the FIRST screen users see -->
+
+    <div class="hero-content">
+    <!-- Container for text on top of image -->
+
+      <h1>Autumn / Winter 2026</h1>
+      <!-- Main campaign headline -->
+
+      <p>Redefining Modern Youth Luxury</p>
+      <!-- Supporting tagline -->
+
+      <a href="products.html" class="cta-btn">
+      <!-- CTA = Call To Action button
+           Using <a> ensures navigation ALWAYS works -->
+
+        Explore Collection
+
+      </a>
+
+    </div>
+  </section>
+  <!-- ================= FEATURED COLLECTIONS ================= -->
+
+<section class="collections">
+
+  <h2>Featured Collections</h2>
+  <!-- Section title -->
+
+  <div class="collection-grid">
+  <!-- Container holding all tiles -->
+
+    <!-- COLLECTION TILE 1 -->
+    <a href="products.html" class="collection-card">
+      <!-- Entire card is clickable (best UX) -->
+
+      <img src="https://picsum.photos/800?1" alt="Streetwear">
+      <!-- Replace later with real fashion image -->
+
+      <div class="collection-label">Streetwear</div>
+      <!-- Text overlay on image -->
+    </a>
+
+
+    <!-- COLLECTION TILE 2 -->
+    <a href="products.html" class="collection-card">
+      <img src="https://picsum.photos/800?2" alt="Bags">
+      <div class="collection-label">Bags</div>
+    </a>
+
+
+    <!-- COLLECTION TILE 3 -->
+    <a href="products.html" class="collection-card">
+      <img src="https://picsum.photos/800?3" alt="Accessories">
+      <div class="collection-label">Accessories</div>
+    </a>
+
+  </div>
+
+</section>
+<!-- ================= TRENDING PRODUCTS ================= -->
+
+<section class="products">
+
+  <h2>Trending Now</h2>
+
+  <div class="product-grid">
+
+    <!-- PRODUCT 1 -->
+    <a href="product.html" class="product-card">
+
+      <img src="https://picsum.photos/600?11" alt="Leather Jacket">
+
+      <div class="product-info">
+        <h3>Leather Jacket</h3>
+        <p>$420</p>
+      </div>
+
+    </a>
+
+
+    <!-- PRODUCT 2 -->
+    <a href="product.html" class="product-card">
+
+      <img src="https://picsum.photos/600?12" alt="Street Sneakers">
+
+      <div class="product-info">
+        <h3>Street Sneakers</h3>
+        <p>$190</p>
+      </div>
+
+    </a>
+
+
+    <!-- PRODUCT 3 -->
+    <a href="product.html" class="product-card">
+
+      <img src="https://picsum.photos/600?13" alt="Minimal Bag">
+
+      <div class="product-info">
+        <h3>Minimal Bag</h3>
+        <p>$280</p>
+      </div>
+
+    </a>
+
+  </div>
+
+</section>
+
+
+<script src="script.js"></script>
 </body>
 </html>

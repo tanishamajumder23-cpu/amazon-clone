@@ -1,0 +1,283 @@
+/* ================= RESET ================= */
+
+/* Removes default browser spacing */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif; 
+  /* Clean modern font for body text */
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  position: fixed;
+  /* Keeps navbar visible while scrolling */
+
+  top: 0;
+  width: 100%;
+  height: 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* Logo left, links right */
+
+  padding: 0 5%;
+  /* Responsive side spacing */
+
+  background: rgba(255, 255, 255, 0.85);
+  /* Slight transparency = premium look */
+
+  backdrop-filter: blur(10px);
+  /* Glass effect (very Awwwards / Apple style) */
+
+  box-sizing: border-box;
+  z-index: 1000;
+  /* Ensures navbar stays above everything */
+}
+
+
+/* Brand logo styling */
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+/* Navigation links container */
+.nav-links a {
+  margin-left: 28px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+
+/* Hover effect */
+.nav-links a:hover {
+  color: #C6A75E;
+  /* Gold accent on hover */
+}
+
+
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+  height: 100vh;
+  /* Makes hero fill entire screen height */
+
+  background: url("https://picsum.photos/1920/1080") center/cover no-repeat;
+  /* Fullscreen background image */
+
+  display: flex;
+  align-items: center;
+  /* Vertically center content */
+
+  padding: 0 8%;
+  box-sizing: border-box;
+
+  color: white;
+
+  position: relative;
+}
+
+
+/* Dark overlay for readability */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.35);
+  /* Darkens image so text pops */
+}
+
+
+/* Content sits above overlay */
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Main campaign headline */
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 90px);
+  /* Responsive typography:
+     min 48px → scales → max 90px */
+
+  margin: 0;
+}
+
+
+/* Tagline */
+.hero-content p {
+  margin: 18px 0 30px;
+  font-size: 18px;
+}
+
+
+/* ================= CTA BUTTON ================= */
+
+.cta-btn {
+  display: inline-block;
+
+  padding: 14px 36px;
+
+  background: #C6A75E;
+  color: white;
+
+  text-decoration: none;
+  font-weight: 500;
+
+  transition: transform 0.2s, background 0.2s;
+}
+
+
+/* Hover = lift effect */
+.cta-btn:hover {
+  transform: translateY(-2px);
+  background: #b89a4e;
+}
+
+
+/* Click feedback */
+.cta-btn:active {
+  transform: scale(0.96);
+}
+/* ================= COLLECTIONS SECTION ================= */
+
+.collections {
+  padding: 120px 8%;
+  text-align: center;
+  background: #fff;
+}
+
+
+/* Section title */
+.collections h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+
+/* Grid layout */
+.collection-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+  /* Creates 3 equal columns */
+
+  gap: 30px;
+}
+
+
+/* Individual card */
+.collection-card {
+  position: relative;
+  overflow: hidden;
+
+  text-decoration: none;
+  color: white;
+}
+
+
+/* Image styling */
+.collection-card img {
+  width: 100%;
+  height: 450px;
+
+  object-fit: cover;
+  /* Prevents distortion */
+
+  transition: transform 0.5s ease;
+}
+
+
+/* Hover zoom effect */
+.collection-card:hover img {
+  transform: scale(1.08);
+}
+
+
+/* Text overlay */
+.collection-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+/* ================= PRODUCTS SECTION ================= */
+
+.products {
+  padding: 120px 8%;
+  text-align: center;
+  background: #f8f8f8;
+}
+
+
+.products h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+
+
+/* Grid layout */
+.product-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+
+/* Product card */
+.product-card {
+  text-decoration: none;
+  color: #111;
+}
+
+
+/* Product image */
+.product-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+
+/* Subtle hover zoom */
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+
+/* Product info text */
+.product-info {
+  text-align: left;
+  margin-top: 14px;
+}
+
+
+.product-info h3 {
+  margin: 0;
+  font-weight: 500;
+}
+
+
+.product-info p {
+  margin-top: 6px;
+  color: #666;
+}
